@@ -117,8 +117,7 @@ treck-bus/
 •	npm or yarn
 **Steps**
 
-git clone https://github.com/your-username/transport-tracker.git
-cd transport-tracker
+git clone https://github.com/your-username/transport-tracker.git cd transport-tracker
 npm install
 npm start
 The application will start locally and connect to the WebSocket server for live updates.
